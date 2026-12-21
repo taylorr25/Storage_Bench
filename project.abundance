@@ -15,7 +15,7 @@
     },
     {
       "name": "Middle_Lid_Angle",
-      "ioValue": 0
+      "ioValue": 68
     },
     {
       "name": "Right_Lid_Angle",
@@ -710,7 +710,7 @@
         },
         {
           "name": "Middle_Lid_Angle",
-          "ioValue": 0
+          "ioValue": 68
         },
         {
           "name": "Right_Lid_Angle",
@@ -87947,7 +87947,7 @@
             },
             {
               "name": "Middle_Lid_Angle",
-              "ioValue": 0
+              "ioValue": 68
             },
             {
               "name": "Right_Lid_Angle",
@@ -87969,7 +87969,7 @@
               "ioValues": [
                 {
                   "name": "Lid_Angle",
-                  "ioValue": 0
+                  "ioValue": 68
                 },
                 {
                   "name": "Left_Face",
@@ -88217,7 +88217,7 @@
                     },
                     {
                       "name": "x-axis degrees",
-                      "ioValue": -4,
+                      "ioValue": -72,
                       "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                     },
                     {
@@ -91996,8 +91996,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.2731,
-              "y": 0.4178,
+              "x": 0.2714,
+              "y": 0.4102,
               "uniqueID": "id-86409",
               "name": "Left Lid",
               "ioValues": [
@@ -93668,8 +93668,8 @@
             },
             {
               "atomType": "Color",
-              "x": 0.8856,
-              "y": 0.2635,
+              "x": 0.8806,
+              "y": 0.2768,
               "uniqueID": "id-89419",
               "ioValues": [
                 {
@@ -94074,18 +94074,18 @@
               "downwardFaceIndex": 3,
               "faceCount": 10,
               "faceNormal": [
-                -0.9999999999999997,
-                -6.9219911071049004e-18,
-                4.84032770421176e-19
+                -1.0000000000000004,
+                1.7686919020658083e-16,
+                1.7420404064217302e-16
               ]
             },
             {
               "downwardFaceIndex": 3,
               "faceCount": 10,
               "faceNormal": [
-                -0.9999999999999997,
-                -6.9219911071049004e-18,
-                4.84032770421176e-19
+                -1.0000000000000004,
+                1.7686919020658083e-16,
+                1.7420404064217302e-16
               ]
             },
             {
@@ -94093,17 +94093,17 @@
               "faceCount": 6,
               "faceNormal": [
                 0,
-                -0.0697564737441253,
-                -0.9975640502598242
+                -0.9510565162951535,
+                -0.30901699437494745
               ]
             },
             {
-              "downwardFaceIndex": 1,
-              "faceCount": 10,
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
               "faceNormal": [
                 0,
-                -0.0697564737441253,
-                -0.9975640502598239
+                -0.9510565162951535,
+                -0.30901699437494745
               ]
             },
             {
