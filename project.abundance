@@ -10,8 +10,16 @@
       "ioValue": 18
     },
     {
-      "name": "Lid_Angle",
+      "name": "Left_Lid_Angle",
+      "ioValue": 0
+    },
+    {
+      "name": "Middle_Lid_Angle",
       "ioValue": 68
+    },
+    {
+      "name": "Right_Lid_Angle",
+      "ioValue": 0
     }
   ],
   "topLevel": true,
@@ -641,6 +649,28 @@
       ]
     },
     {
+      "atomType": "Input",
+      "x": 0.0252,
+      "y": 0.3355,
+      "uniqueID": "id-144086",
+      "name": "Middle_Lid_Angle",
+      "type": "range",
+      "options": [],
+      "min": 0,
+      "max": 97
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0252,
+      "y": 0.427,
+      "uniqueID": "id-144089",
+      "name": "Right_Lid_Angle",
+      "type": "range",
+      "options": [],
+      "min": 0,
+      "max": 97
+    },
+    {
       "atomType": "Output",
       "x": 0.98,
       "y": 0.5,
@@ -657,7 +687,7 @@
       "x": 0.0252,
       "y": 0.244,
       "uniqueID": "id-2783",
-      "name": "Lid_Angle",
+      "name": "Left_Lid_Angle",
       "type": "range",
       "options": [],
       "min": 0,
@@ -675,12 +705,42 @@
           "ioValue": 18
         },
         {
-          "name": "Lid_Angle",
+          "name": "Left_Lid_Angle",
+          "ioValue": 0
+        },
+        {
+          "name": "Middle_Lid_Angle",
           "ioValue": 68
+        },
+        {
+          "name": "Right_Lid_Angle",
+          "ioValue": 0
         }
       ],
       "topLevel": false,
       "allAtoms": [
+        {
+          "atomType": "Input",
+          "x": 0.0252,
+          "y": 0.3355,
+          "uniqueID": "id-144080",
+          "name": "Middle_Lid_Angle",
+          "type": "range",
+          "options": [],
+          "min": 0,
+          "max": 97
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0252,
+          "y": 0.427,
+          "uniqueID": "id-144083",
+          "name": "Right_Lid_Angle",
+          "type": "range",
+          "options": [],
+          "min": 0,
+          "max": 97
+        },
         {
           "atomType": "Output",
           "x": 0.98,
@@ -86157,15 +86217,15 @@
           "ioValues": [
             {
               "name": "Left_Lid_Angle",
-              "ioValue": 68
+              "ioValue": 0
             },
             {
               "name": "Middle_Lid_Angle",
-              "ioValue": 10
+              "ioValue": 68
             },
             {
               "name": "Right_Lid_Angle",
-              "ioValue": 10
+              "ioValue": 0
             }
           ],
           "topLevel": false,
@@ -86179,7 +86239,7 @@
               "ioValues": [
                 {
                   "name": "Lid_Angle",
-                  "ioValue": 10
+                  "ioValue": 68
                 },
                 {
                   "name": "Left_Face",
@@ -86570,7 +86630,7 @@
                     },
                     {
                       "name": "x-axis degrees",
-                      "ioValue": -14,
+                      "ioValue": -72,
                       "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                     },
                     {
@@ -86709,7 +86769,7 @@
               "ioValues": [
                 {
                   "name": "Lid_Angle",
-                  "ioValue": 10
+                  "ioValue": 0
                 },
                 {
                   "name": "Left_Face",
@@ -87101,7 +87161,7 @@
                     },
                     {
                       "name": "x-axis degrees",
-                      "ioValue": -14,
+                      "ioValue": -4,
                       "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                     },
                     {
@@ -90211,7 +90271,7 @@
               "ioValues": [
                 {
                   "name": "Lid_Angle",
-                  "ioValue": 68
+                  "ioValue": 0
                 },
                 {
                   "name": "Drain_Slope",
@@ -90377,7 +90437,7 @@
                     },
                     {
                       "name": "Lid_Angle",
-                      "ioValue": 68
+                      "ioValue": 0
                     },
                     {
                       "name": "Drain_Slope",
@@ -90478,7 +90538,7 @@
                         },
                         {
                           "name": "x-axis degrees",
-                          "ioValue": -72,
+                          "ioValue": -4,
                           "currentEquation": "-1*(Lid_Angle+Drain_Slope)"
                         },
                         {
@@ -91726,7 +91786,7 @@
           "x": 0.0252,
           "y": 0.244,
           "uniqueID": "id-87282",
-          "name": "Lid_Angle",
+          "name": "Left_Lid_Angle",
           "type": "range",
           "options": [],
           "min": 0,
@@ -91734,6 +91794,16 @@
         }
       ],
       "allConnectors": [
+        {
+          "ap2Name": "Middle_Lid_Angle",
+          "ap1ID": "id-144080",
+          "ap2ID": "id-86220"
+        },
+        {
+          "ap2Name": "Right_Lid_Angle",
+          "ap1ID": "id-144083",
+          "ap2ID": "id-86220"
+        },
         {
           "ap2Name": "Shape2",
           "ap1ID": "id-69935",
@@ -91807,17 +91877,17 @@
           ],
           "orientations": [
             {
-              "downwardFaceIndex": 4,
+              "downwardFaceIndex": 3,
               "faceCount": 10,
               "faceNormal": [
-                1,
-                -2.465190328815662e-31,
-                -2.220446049250312e-16
+                -1,
+                2.465190328815662e-31,
+                2.220446049250312e-16
               ]
             },
             {
               "downwardFaceIndex": 4,
-              "faceCount": 14,
+              "faceCount": 15,
               "faceNormal": [
                 1,
                 -2.465190328815662e-31,
@@ -91883,8 +91953,8 @@
               "faceCount": 12,
               "faceNormal": [
                 0,
-                -0.9510565162951542,
-                -0.30901699437494706
+                -0.0697564737441253,
+                -0.9975640502598239
               ]
             },
             {
@@ -91892,8 +91962,8 @@
               "faceCount": 12,
               "faceNormal": [
                 0,
-                -0.24192189559966798,
-                -0.9702957262759959
+                -0.9510565162951542,
+                -0.30901699437494706
               ]
             },
             {
@@ -91901,8 +91971,8 @@
               "faceCount": 12,
               "faceNormal": [
                 0,
-                -0.24192189559966773,
-                -0.9702957262759965
+                -0.0697564737441253,
+                -0.9975640502598242
               ]
             }
           ],
@@ -92120,7 +92190,17 @@
       "ap2ID": "id-130952"
     },
     {
-      "ap2Name": "Lid_Angle",
+      "ap2Name": "Middle_Lid_Angle",
+      "ap1ID": "id-144086",
+      "ap2ID": "id-69658"
+    },
+    {
+      "ap2Name": "Right_Lid_Angle",
+      "ap1ID": "id-144089",
+      "ap2ID": "id-69658"
+    },
+    {
+      "ap2Name": "Left_Lid_Angle",
       "ap1ID": "id-2783",
       "ap2ID": "id-69658"
     },
