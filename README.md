@@ -7,9 +7,9 @@
 ## Inputs
 
 - **Wood_Thickness** (number)
-- **Left_Lid_Angle** (range)
 - **Middle_Lid_Angle** (range)
 - **Right_Lid_Angle** (range)
+- **Left_Lid_Angle** (range)
 
 
 
