@@ -16,8 +16,14 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
+|Defender Security U 9943 cam lock, 3/4 in hole, stainless face, straight + offset cams, 2 keys|2|$19.38|https://www.doitbest.com/product/200375/defender-security-3-4-stainless-steel-drawer-cabinet-lock-keyed-different-200375/|
+|Everbilt 1 in x 4 ft x 1/8 in aluminum angle (model 6411) - lock tabs cut 40 mm long|2.0004|$39.30|https://www.homedepot.com/p/Everbilt-1-in-x-4-ft-1-8-in-Thick-Aluminum-Angle-6411/332734735|
+|Everbilt 1 in x 8 ft x 1/8 in aluminum flat bar (model 6208) - lock bar, cut to 2340 mm|2|$48.00|https://www.homedepot.com/p/Everbilt-1-in-x-8-ft-1-8-in-Thick-Aluminum-Flat-Bar-6208/332733876|
 |Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
 |Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
-|Total: |105|$2206.13| |
+|Climax C-050-S stainless set-screw shaft collar, 1/2 in bore, 1 in OD|4|$27.96|https://www.zoro.com/climax-metal-products-shaft-collar-1-piece-12-in-stainless-steel-round-set-screw-locking-12-in-1-in-collar-od-c-050-s/i/G9787303/|
+|316L stainless rod, 1/2 in dia x 8 ft (Zoro Select ROD-316-0.5X96) - lid axle|2|$205.98|https://www.zoro.com/zoro-select-stainlesssteelrod316l-05in-od-8ft-l-rod-316-05x96/i/G216117483/|
+|6063 aluminum U-channel, 2 in wide x 1/2 in legs x 1/8 in wall, 8 ft (Zoro G4334145) - lid joint gutters|2|$125.72|https://www.zoro.com/zoro-select-u-channel-al-6063-12-in-leg-2-in-x-8-ft-63ch125x5x2-96/i/G4334145/|
+|Total: |119.0004|$2672.47| |
 
 _Amazon links in this list are affiliate links to fund development_
